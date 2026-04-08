@@ -86,5 +86,33 @@
 
 	"Training": {
 		"Hello, there is nothing here yet!": "Hello, there is nothing here yet!"
+	},
+	"Table": {
+		"Username": "Username",
+		"Created": "Created",
+		"LastSignIn": "Last Sign In",
+		"Address": "Address",
+		"Actions": "Actions",
+		"Meme": "Meme"
+	},
+	"Detail": {
+		"Back": "Back to Table",
+		"Title": "Record Detail",
+		"NotFound": "Record not found",
+		"Id": "ID",
+		"Username": "Username",
+		"Email": "Email",
+		"Created": "Created",
+		"LastSignIn": "Last Sign In",
+		"Address": "Address",
+		"PhoneNumber": "Phone Number",
+		"IpAddress": "IP Address",
+		"MacAddress": "MAC Address"
+	},
+	"Modal": {
+		"MemeFor": "Meme for",
+		"Loading": "Fetching meme...",
+		"Error": "Could not load meme. Try again.",
+		"Close": "Close"
 	}
 }

@@ -8,7 +8,7 @@ This is a training task for developers who like challenges :)
 
 `https://devtest.teskalabs.com/data`
 
-`https://devtest.teskalabs.com/detail/<id>`
+`https://devtest.teskalabs.com/detail/<id>`star
 
 ### TeskaLabs WebUI libraries
 
